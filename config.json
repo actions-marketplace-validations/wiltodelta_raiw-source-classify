@@ -17,8 +17,8 @@
     "ai": 1
   },
   "schema": "multi-provider-source-v11",
-  "artifact_file": "multi-provider-source-v11.npz",
-  "artifact_sha256": "ff53f60e648ec7501a53f32c4332ac8c1a4d4d2a55fa30fc9be6a9f4d4a31a8b",
+  "artifact_file": "multi-provider-source-v12.npz",
+  "artifact_sha256": "ea7cae972b4bd300653692a9a2ace5a88e6bd896a473c2424bf70cfdf2d53a77",
   "feature_dimension": 512,
   "stacked_stage2_dimension": 666,
   "providers": [
@@ -38,6 +38,6 @@
   "runtime": "onnxruntime",
   "package": "remove-ai-watermarks[source-classify]",
   "github_repo": "wiltodelta/raiw-source-classify",
-  "github_release_tag": "v11",
+  "github_release_tag": "v12",
   "license": "apache-2.0"
 }
